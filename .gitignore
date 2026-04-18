@@ -1,5 +1,8 @@
-.venv/
+outputs/province_risk_dashboard.csv
+outputs/model.pkl
 data/application_train.csv
 data/processed_data.csv
+data/canada_provinces.geojson
+.venv/
 __pycache__/
 .ipynb_checkpoints/
